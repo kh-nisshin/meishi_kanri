@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, system-ui, sans-serif;
+  --color-ink: #2b2b2b;
+  --color-sub: #8a8a8a;
+  --color-line: #ececec;
+  --color-accent: #1e5aa8;
+}
+
+html, body { height: 100%; }
+body { color: var(--color-ink); background: #fff; -webkit-tap-highlight-color: transparent; }
